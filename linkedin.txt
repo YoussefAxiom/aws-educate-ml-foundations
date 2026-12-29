@@ -1,0 +1,3 @@
+العنوان: Machine learning foundations: k-means and logistic regression from scratch
+الوصف: Supervised and unsupervised learning implemented in numpy with a reproducible split, standardisation and unit tests.
+المهارات: Machine Learning, numpy, Python, Model Evaluation
